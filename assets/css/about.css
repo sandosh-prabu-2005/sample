@@ -1,0 +1,552 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; 
+}
+body{
+    width: 100vw;
+    background: url(https://bostami.netlify.app/images/background.jpg);
+    min-height: 100vh;
+    max-height: fit-content;
+    overflow-x: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.whole{ 
+    width: 80%;
+    height: 100%;
+    /* background-color: aqua;   */
+}
+.header{
+    width: 100%;
+    height: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    /* background-color: aqua; */
+}
+.header img{
+    width: 10%;
+}
+.subject{
+    /* height: 20px; */
+    width: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: 'Quicksand', sans-serif;  
+    /* background-color: #f95053;  */
+}
+.subject button{
+    width: 90px;
+    padding: 14px;
+    border-radius: 20px;
+    border-style: none;
+    color: black;
+    font-family: 'Roboto', sans-serif;
+    transition: 3s;
+}
+.subject a{
+    width: 110 px;
+    text-decoration: none;
+    color: black;
+}
+.subject h3{
+    width: 115px;
+    background-color: white;
+    padding: 10px;
+    transition: 0.25s;
+    /* text-decoration: overline; */
+    border-radius: 10px;
+    box-shadow: 0px 0px 5px black;
+}   
+.subject h3:hover{
+    background: linear-gradient(90deg,#f95053,#de2774 );
+}
+.moon button{
+    width: 50px;
+    transition: 1s;
+    border-radius: 100%;
+}
+.moon button:hover{
+    background: linear-gradient(90deg,#f95053,#de2774 );
+}
+.content{
+    background-color: aliceblue;
+    width: 100%;
+    height: 100%;
+    padding-top: 50px;
+    padding-left: 50px;
+    border-radius: 15px;
+}
+.aboutme {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.aboutme h1{
+    width: 250px;
+    /* background-color: antiquewhite; */
+    font-family: 'Quicksand', sans-serif;
+    font-size: 55px;
+}
+.aboutme p{
+    margin-left: 10px;
+    width: 250px;
+    height: 5px;
+    background: linear-gradient(90deg,#f95053,#de2774 );
+}
+.pic{
+    /* background-color: cadetblue; */
+    width: 100%;
+    height: 60%;
+    margin-top: 20px;
+    display: flex;
+    align-items: safe;
+    justify-content: flex;
+}
+.pic img{
+    width: 30%;
+    height: 450px;
+    margin-right: 50px;
+    border-radius: 50px;
+}
+.whoami{
+    width: 700%;
+    margin-left: 0px;
+    /* background-color: blue; */
+    display: flex;
+    align-items: flex-start;
+    font-size: 20px;
+    flex-direction: column;
+}
+.personal{
+    /* background-color: azure; */
+    width: 100%;
+    height: 12%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.grid{
+    width: 100%;
+    height: 80%;
+    /* background-color: violet; */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 10px;
+}
+.box2 {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    display: grid;
+    /* background-color: aqua; */
+    grid-template-columns: repeat(3,2fr);
+    grid-gap: 30px;
+    align-items: center;
+    justify-content: center;
+}
+.skill1{
+    width: auto;
+    height: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: lightsalmon;
+    padding: 20px;
+    border-radius: 30px;
+    font-size: x-large;
+}
+.skill2{
+    width: auto;
+    height: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: lightyellow;
+    padding: 20px;
+    font-size: x-large;
+    border-radius: 30px;
+}
+.skill3{
+    width: auto;
+    height: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: lightslategrey;
+    padding: 20px;
+    border-radius: 30px;
+    font-size: x-large;
+}
+.skill4{
+    width: auto;
+    height: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: lightpink;
+    padding: 20px;
+    border-radius: 30px;
+    font-size: x-large;
+}
+.skill5{
+    width: auto;
+    height: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color:lightblue;
+    padding: 20px;
+    border-radius: 30px;
+    font-size: x-large;
+}
+.skill6{
+    width: auto;
+    height: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: lightgreen;
+    padding: 20px;
+    border-radius: 30px;
+    font-size: x-large;
+}
+
+/* General */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    width: 100vw;
+    background: url(https://bostami.netlify.app/images/background.jpg);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Header */
+.header img {
+    width: 10%;
+}
+.subject {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.subject h3 {
+    width: 115px;
+    background-color: white;
+    padding: 10px;
+    transition: 0.25s;
+    border-radius: 10px;
+    box-shadow: 0px 0px 5px black;
+}
+.subject h3:hover {
+    background: linear-gradient(90deg, #f95053, #de2774);
+    color: white;
+    transform: scale(1.05);
+}
+
+/* Interactive Buttons */
+.moon button {
+    width: 50px;
+    transition: all 0.4s ease-in-out;
+    border-radius: 100%;
+    cursor: pointer;
+}
+.moon button:hover {
+    background: linear-gradient(90deg, #f95053, #de2774);
+    transform: rotate(360deg);
+}
+
+/* About Me Section */
+.aboutme h1 {
+    font-family: 'Quicksand', sans-serif;
+    font-size: 55px;
+}
+.pic img {
+    width: 30%;
+    height: 450px;
+    margin-right: 50px;
+    border-radius: 50px;
+    transition: transform 0.3s ease;
+}
+.pic img:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Skills Section */
+.box2 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 30px;
+}
+.box2 div {
+    padding: 20px;
+    border-radius: 30px;
+    text-align: center;
+    transition: all 0.3s ease-in-out;
+}
+.box2 div:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Skill Colors */
+.skill1 { background-color: lightsalmon; }
+.skill2 { background-color: lightyellow; }
+.skill3 { background-color: lightslategrey; }
+.skill4 { background-color: lightpink; }
+.skill5 { background-color: lightblue; }
+.skill6 { background-color: lightgreen; }
+
+/* Personal Info Icons */
+.personal i {
+    color: #f95053;
+    transition: color 0.3s ease;
+}
+.personal i:hover {
+    color: #de2774;
+}
+
+
+
+
+
+
+
+@media screen and (max-width:1200px) {
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box; 
+    }
+    body{
+        width: 100vw;
+        background: url(https://bostami.netlify.app/images/background.jpg);
+        min-height: 100vh;
+        max-height: fit-content;
+        overflow-x: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .whole{ 
+        width: 90%;
+        height: 110%;
+        /* background-color: aqua;   */
+    }
+    .header{
+        width: 100%;
+        height: 10%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 20px;
+        display: none;
+        /* background-color: aqua; */
+    }
+    .header img{
+        width: 10%;
+    }
+    .subject{
+        /* height: 20px; */
+        width: 70%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-family: 'Quicksand', sans-serif;  
+        /* background-color: #f95053;  */
+    }
+    .subject button{
+        width: auto;
+        padding: 0px;
+        border-radius: 20px;
+        border-style: none;
+        color: black;
+        font-family: 'Roboto', sans-serif;
+        transition: 3s;
+    }
+    .subject a{
+        width: auto;
+        text-decoration: none;
+        color: black;
+    }
+    .subject h3{
+        width: auto;
+        background-color: white;
+        padding: 0px;
+        transition: 0.25s;
+        /* text-decoration: overline; */
+        border-radius: 10px;
+        box-shadow: 0px 0px 5px black;
+    }   
+    .subject h3:hover{
+        background: linear-gradient(90deg,#f95053,#de2774 );
+    }
+    .moon button{
+        width: 50px;
+        transition: 1s;
+        border-radius: 100%;
+    }
+    .moon button:hover{
+        background: linear-gradient(90deg,#f95053,#de2774 );
+    }
+    .content{
+        background-color: aliceblue;
+        width: auto;
+        height: 100%;
+        padding-top: 0px;
+        padding-left: 0px;
+        border-radius: 15px;
+    }
+    .aboutme {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+    }
+    .aboutme h1{
+        width: auto;
+        /* background-color: antiquewhite; */
+        font-family: 'Quicksand', sans-serif;
+        font-size: 55px;
+    }
+    .aboutme p{
+        margin-left: 0px;
+        width: auto;
+        height: 5px;
+        background: linear-gradient(90deg,#f95053,#de2774 );
+    }
+    .pic{
+        /* background-color: cadetblue; */
+        width: 100%;
+        height: 60%;
+        margin-top: 20px;
+        display: flex;
+        align-items: safe;
+        justify-content: flex;
+    }
+    .pic img{
+        width: 30%;
+        margin-right: 50px;
+    }
+    .whoami{
+        width: auto;
+        margin-left: 0px;
+        /* background-color: blue; */
+        display: flex;
+        align-items: flex-start;
+        font-size: 20px;
+        flex-direction: column;
+    }
+    .personal{
+        /* background-color: azure; */
+        width: auto;
+        height: 12%;
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        margin-top: 0px;
+    }
+    .grid{
+        width: 100%;
+        height: 80%;
+        /* background-color: violet; */
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        padding: 0px;
+    }
+    .box2 {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        display: grid;
+        /* background-color: aqua; */
+        grid-template-columns: repeat(2,2fr);
+        grid-gap: 30px;
+        align-items: center;
+        justify-content: center;
+    }
+    .skill1{
+        width: auto;
+        height: 180px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        background-color: lightsalmon;
+        padding: 10px;
+        border-radius: 30px;
+        font-size: x-large;
+    }
+    .skill2{
+        width: auto;
+        height: 180px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        background-color: lightyellow;
+        padding: 10px;
+        /* font-size: x-large; */
+        border-radius: 30px;
+    }
+    .skill3{
+        width: auto;
+        height: 180px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        background-color: lightslategrey;
+        padding: 10px;
+        border-radius: 30px;
+        /* font-size: x-large; */
+    }
+    .skill4{
+        width: auto;
+        height: 180px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        background-color: lightpink;
+        padding: 10px;
+        border-radius: 30px;
+        /* font-size: x-large; */
+    }
+    .skill5{
+        width: auto;
+        height: 180px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        background-color:lightblue;
+        padding: 10px;
+        border-radius: 30px;
+        /* font-size: x-large; */
+    }
+    .skill6{
+        width: auto;
+        height: 180px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        background-color: lightgreen;
+        padding: 10px;
+        border-radius: 30px;
+        /* font-size: x-large; */
+    }
+}
+
